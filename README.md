@@ -87,7 +87,7 @@ mbox2.example.com
 
 The initial roles assigned during the standard installation must remain on the servers configured in the standard environment. Follow these guidelines:
 
-```plaintext
+```
 - Do not assign the `master` role (for LDAP) or the `primary` role (for PostgreSQL) 
   to any additional servers being configured as extra masters.
   
@@ -163,6 +163,9 @@ filesdocs2.example.com
 [previewServers]
 filesdocs1.example.com
 filesdocs2.example.com
+
+[turnServers]
+#not_proxy_hostname public_ip_address=x.y.z.t pubHostname=turn.example.com
 
 [videoServers]
 #hostname public_ip_address=x.y.z.t

@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 * Removed the obsolete carbonio-license-service package from the LDAP Multi-Master installation playbook.
+* Added TURN Server inventory support and validation across Kafka, LDAP, and Patroni playbooks, ensuring consistency with the Carbonio installation and upgrade playbooks.
 
 ### Bug Fixes
 * Fixed Patroni installation on RHEL 9.9 by replacing the obsolete python3-consul dependency with py-consul, ensuring compatibility with the updated PGDG repositories.
