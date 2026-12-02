@@ -8,7 +8,7 @@ The role:
 
 - validates required inventory groups;
 - checks inventory hostnames and configuration values;
-- validates Video Server IP addresses;
+- validates Video Server, Turn Server IP addresses;
 - verifies required password files;
 - stops the playbook when validation fails.
 
