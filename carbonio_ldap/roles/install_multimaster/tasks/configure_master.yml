@@ -37,7 +37,9 @@
   become: true
   become_method: su
   become_user: zextras
-  ansible.builtin.command: "/opt/zextras/bin/zmcontrol restart"
+  ansible.builtin.command:
+    argv: [setsid, --wait, /opt/zextras/bin/zmcontrol, restart]
+    chdir: /opt/zextras
   when:
     - inventory_hostname in groups["masterDirectoryServers"]
     - ldap_role == "master"

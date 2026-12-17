@@ -13,6 +13,7 @@ All notable changes to this project will be documented in this file.
 ### Bug Fixes
 * Fixed Patroni installation on RHEL 9.9 by replacing the obsolete python3-consul dependency with py-consul, ensuring compatibility with the updated PGDG repositories.
 * Fixed Ubuntu repository detection.
+* Detached init.d service restarts from the Ansible session.
 
 
 ### [26.9.0] (2026-10-15)

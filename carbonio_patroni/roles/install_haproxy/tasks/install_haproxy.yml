@@ -78,7 +78,9 @@
   become: true
   become_method: su
   become_user: zextras
-  ansible.builtin.command: "/opt/zextras/bin/zmcontrol restart"
+  ansible.builtin.command:
+    argv: [setsid, --wait, /opt/zextras/bin/zmcontrol, restart]
+    chdir: /opt/zextras
   when: 
     - inventory_hostname in groups['applicationServers']
     - ansible_facts.distribution_major_version != "9"
